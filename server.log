@@ -1,0 +1,137 @@
+[2026-02-25 20:57:24] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 20:57:37] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-25 20:57:37] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-25 20:57:37] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-02-25 21:13:57] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 21:14:06] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-25 21:14:08] [INFO   ] Nouvel utilisateur inscrit : alice
+[2026-02-25 21:15:55] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 21:16:17] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-25 21:16:19] [INFO   ] Nouvel utilisateur inscrit : alice
+[2026-02-25 21:23:34] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 21:23:45] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-25 21:23:47] [INFO   ] Nouvel utilisateur inscrit : alice
+[2026-02-25 21:30:37] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 23:42:38] [INFO   ] Initialisation Hibernate...
+[2026-02-25 23:42:40] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-25 23:42:40] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 23:45:55] [INFO   ] Initialisation Hibernate...
+[2026-02-25 23:45:58] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-25 23:45:58] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 23:47:16] [INFO   ] Initialisation Hibernate...
+[2026-02-25 23:47:19] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-25 23:47:19] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 23:54:08] [INFO   ] Initialisation Hibernate...
+[2026-02-25 23:54:11] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-25 23:54:11] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-25 23:54:18] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-25 23:54:19] [INFO   ] Nouvel utilisateur inscrit : alice
+[2026-02-25 23:54:19] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-25 23:54:19] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-02-26 00:06:04] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-26 00:08:47] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-26 00:34:25] [INFO   ] Initialisation Hibernate...
+[2026-02-26 00:34:27] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-26 00:34:27] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-26 00:34:40] [INFO   ] Initialisation Hibernate...
+[2026-02-26 00:34:42] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-26 00:34:42] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-26 00:37:24] [INFO   ] Initialisation Hibernate...
+[2026-02-26 00:37:27] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-26 00:37:27] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-26 00:39:12] [INFO   ] Initialisation Hibernate...
+[2026-02-26 00:39:14] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-26 00:39:14] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-26 00:44:54] [INFO   ] Initialisation Hibernate...
+[2026-02-26 00:44:57] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-26 00:44:57] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-26 00:45:07] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-26 00:45:46] [INFO   ] Nouvel utilisateur inscrit : bob
+[2026-02-26 00:45:49] [CONNEXION   ] Utilisateur connecté : bob
+[2026-02-26 00:53:34] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-26 00:53:54] [INFO   ] Nouvel utilisateur inscrit : ali
+[2026-02-26 00:53:56] [CONNEXION   ] Utilisateur connecté : ali
+[2026-02-26 00:54:06] [MESSAGE     ] De : ali ──► À : bob
+[2026-02-26 00:54:19] [MESSAGE     ] De : bob ──► À : ali
+[2026-02-26 00:54:38] [MESSAGE     ] De : ali ──► À : bob
+[2026-02-26 00:54:53] [MESSAGE     ] De : bob ──► À : ali
+[2026-02-26 00:57:17] [MESSAGE     ] De : ali ──► À : bob
+[2026-02-26 01:00:51] [DECONNEXION ] Utilisateur déconnecté : bob | Raison : Déconnexion normale
+[2026-02-26 01:00:51] [DECONNEXION ] Utilisateur déconnecté : bob | Raison : Perte de connexion réseau
+[2026-02-26 01:00:51] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:17:11] [INFO   ] Initialisation Hibernate...
+[2026-02-28 23:17:14] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-02-28 23:17:14] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-02-28 23:18:01] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:18:01] [ERREUR ] Inscription échouée : username déjà pris → alice
+[2026-02-28 23:18:01] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-28 23:18:01] [ERREUR ] Erreur envoi à alice : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+[2026-02-28 23:18:01] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-02-28 23:18:19] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:18:19] [ERREUR ] Inscription échouée : username déjà pris → alice
+[2026-02-28 23:18:19] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-28 23:18:19] [ERREUR ] Erreur envoi à alice : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+[2026-02-28 23:18:19] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-02-28 23:18:25] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:18:25] [ERREUR ] Inscription échouée : username déjà pris → alice
+[2026-02-28 23:18:25] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-28 23:18:25] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-02-28 23:18:35] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:18:35] [ERREUR ] Inscription échouée : username déjà pris → alice
+[2026-02-28 23:18:35] [CONNEXION   ] Utilisateur connecté : alice
+[2026-02-28 23:18:35] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-02-28 23:21:31] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:23:50] [CONNEXION   ] Utilisateur connecté : bob
+[2026-02-28 23:23:50] [INFO   ] 3 messages en attente livrés à bob
+[2026-02-28 23:31:52] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-02-28 23:32:45] [INFO   ] Nouvel utilisateur inscrit : fatima
+[2026-02-28 23:32:47] [CONNEXION   ] Utilisateur connecté : fatima
+[2026-02-28 23:32:57] [MESSAGE     ] De : fatima ──► À : bob
+[2026-02-28 23:33:13] [ERREUR ] Destinataire introuvable : fatima 🔴
+[2026-02-28 23:33:34] [MESSAGE     ] De : fatima ──► À : bob
+[2026-02-28 23:33:55] [ERREUR ] Destinataire introuvable : fatima 🔴
+[2026-02-28 23:34:09] [MESSAGE     ] De : fatima ──► À : bob
+[2026-02-28 23:37:24] [ERREUR ] Destinataire introuvable : fatima 🔴
+[2026-02-28 23:40:43] [MESSAGE     ] De : bob ──► À : fatima
+[2026-02-28 23:41:09] [MESSAGE     ] De : fatima ──► À : bob
+[2026-02-28 23:42:42] [MESSAGE     ] De : bob ──► À : fatima
+[2026-02-28 23:44:42] [MESSAGE     ] De : fatima ──► À : bob
+[2026-02-28 23:45:05] [MESSAGE     ] De : bob ──► À : fatima
+[2026-03-01 00:02:40] [INFO   ] Initialisation Hibernate...
+[2026-03-01 00:02:42] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-03-01 00:02:42] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-03-01 00:04:41] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:04:42] [ERREUR ] Inscription échouée : username déjà pris → alice
+[2026-03-01 00:04:42] [CONNEXION   ] Utilisateur connecté : alice
+[2026-03-01 00:04:42] [ERREUR ] Erreur envoi à alice : Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte
+[2026-03-01 00:04:42] [DECONNEXION ] Utilisateur déconnecté : alice | Raison : Perte de connexion réseau
+[2026-03-01 00:04:54] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:05:11] [CONNEXION   ] Utilisateur connecté : bob
+[2026-03-01 00:05:11] [INFO   ] 5 messages en attente livrés à bob
+[2026-03-01 00:07:37] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:08:36] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:09:09] [CONNEXION   ] Utilisateur connecté : fatima
+[2026-03-01 00:09:09] [INFO   ] 3 messages en attente livrés à fatima
+[2026-03-01 00:09:44] [MESSAGE     ] De : fatima ──► À : bob
+[2026-03-01 00:09:50] [MESSAGE     ] De : bob ──► À : fatima
+[2026-03-01 00:10:04] [MESSAGE     ] De : bob ──► À : fatima
+[2026-03-01 00:15:47] [INFO   ] Initialisation Hibernate...
+[2026-03-01 00:15:50] [INFO   ] ✅ Hibernate connecté à PostgreSQL !
+[2026-03-01 00:15:50] [INFO   ] 🚀 Serveur démarré sur le port 8080
+[2026-03-01 00:16:00] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:16:11] [CONNEXION   ] Utilisateur connecté : fatima
+[2026-03-01 00:16:11] [INFO   ] 2 messages en attente livrés à fatima
+[2026-03-01 00:17:30] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:17:35] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:17:50] [CONNEXION   ] Utilisateur connecté : bob
+[2026-03-01 00:17:50] [INFO   ] 1 messages en attente livrés à bob
+[2026-03-01 00:18:09] [MESSAGE     ] De : bob ──► À : fatima
+[2026-03-01 00:18:26] [MESSAGE     ] De : fatima ──► À : bob
+[2026-03-01 00:18:35] [DECONNEXION ] Utilisateur déconnecté : bob | Raison : Déconnexion normale
+[2026-03-01 00:18:35] [DECONNEXION ] Utilisateur déconnecté : bob | Raison : Perte de connexion réseau
+[2026-03-01 00:18:35] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:18:44] [DECONNEXION ] Utilisateur déconnecté : fatima | Raison : Déconnexion normale
+[2026-03-01 00:18:44] [INFO   ] 🔌 Nouvelle connexion : /127.0.0.1
+[2026-03-01 00:18:44] [DECONNEXION ] Utilisateur déconnecté : fatima | Raison : Perte de connexion réseau
+[2026-03-01 00:19:02] [CONNEXION   ] Utilisateur connecté : fatima
+[2026-03-01 00:19:02] [INFO   ] 1 messages en attente livrés à fatima
